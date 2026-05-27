@@ -200,7 +200,13 @@ const updateProduct = async (req, res) => {
   }
 
   const updated = await product.save();
-  res.json(updated);
+
+const populated = await updated.populate(
+  'seller',
+  'name email college phone profileImage'
+);
+
+res.json(populated);
 };
 
 // DELETE /api/products/:id
