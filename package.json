@@ -1,0 +1,11 @@
+{
+  "name": "campuscart-ai",
+  "version": "1.0.0",
+  "description": "CampusCart AI - Marketplace for College Students",
+  "scripts": {
+    "install-all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev": "cd backend && npm run dev",
+    "dev-frontend": "cd frontend && npm run dev",
+    "start": "cd backend && npm start"
+  }
+}
